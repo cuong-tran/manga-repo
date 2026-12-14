@@ -14127,13 +14127,13 @@
         "name": "EZmanga",
         "packageName": "eu.kanade.tachiyomi.extension.en.ezmanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-0/tachiyomi-en.ezmanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-en.ezmanga-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/ezmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-0/tachiyomi-en.ezmanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-en.ezmanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -20555,13 +20555,13 @@
         "name": "Qi Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.qiscans",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-1/tachiyomi-en.qiscans-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-en.qiscans-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/qiscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-1/tachiyomi-en.qiscans-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-en.qiscans-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -40708,20 +40708,20 @@
         "name": "DocTruyen3Q",
         "packageName": "eu.kanade.tachiyomi.extension.vi.doctruyen3q",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.doctruyen3q-v1.6.45.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-vi.doctruyen3q-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/doctruyen3q/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.doctruyen3q-v1.6.45.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-vi.doctruyen3q-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6168143505244976507",
             "name": "DocTruyen3Q",
             "language": "vi",
-            "homeUrl": "https://doctruyen3qhub.club"
+            "homeUrl": "https://doctruyen3qhub.co"
           }
         ]
       },
@@ -40750,20 +40750,20 @@
         "name": "Dua Leo Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.dualeotruyen-v1.6.42.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-vi.dualeotruyen-v1.6.43.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/dualeotruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.dualeotruyen-v1.6.42.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/a22e27d/tachiyomi-vi.dualeotruyen-v1.6.43.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
+        "versionCode": "106043",
+        "versionName": "1.6.43",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1039830224122325226",
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
-            "homeUrl": "https://dualeotruyentj.com"
+            "homeUrl": "https://dualeotruyenzp.com"
           }
         ]
       },
@@ -41314,27 +41314,6 @@
         ]
       },
       {
-        "name": "MeTruyen18",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.metruyen18sbs",
-        "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.metruyen18sbs-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/metruyen18sbs/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.metruyen18sbs-v1.6.1.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8182087188634974257",
-            "name": "MeTruyen18",
-            "language": "vi",
-            "homeUrl": "https://metruyen18.sbs"
-          }
-        ]
-      },
-      {
         "name": "MiMi",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mimi",
         "resources": {
@@ -41431,27 +41410,6 @@
               "https://moetruyen.net",
               "https://truyen.moe"
             ]
-          }
-        ]
-      },
-      {
-        "name": "MoeTruyenSuiCao (unoriginal)",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.moetruyensuicao",
-        "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.moetruyensuicao-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/moetruyensuicao/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/bcea1fd-3/tachiyomi-vi.moetruyensuicao-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7257946851767599928",
-            "name": "MoeTruyenSuiCao (unoriginal)",
-            "language": "vi",
-            "homeUrl": "https://moe.suicaodex.com"
           }
         ]
       },
@@ -42082,27 +42040,6 @@
             "name": "TruyenQQ VN",
             "language": "vi",
             "homeUrl": "https://truyenqq.com.vn"
-          }
-        ]
-      },
-      {
-        "name": "TruyenTini",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.truyentini",
-        "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/081764f/tachiyomi-vi.truyentini-v1.6.66.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/truyentini/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/081764f/tachiyomi-vi.truyentini-v1.6.66.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7837268511554362907",
-            "name": "TruyenTini",
-            "language": "vi",
-            "homeUrl": "https://truyentini.net"
           }
         ]
       },
