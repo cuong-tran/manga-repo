@@ -349,13 +349,13 @@
         "name": "AllPornComics.co",
         "packageName": "eu.kanade.tachiyomi.extension.all.allporncomicsco",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-all.allporncomicsco-v1.6.70.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.allporncomicsco-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/all/allporncomicsco/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-all.allporncomicsco-v1.6.70.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.allporncomicsco-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -631,6 +631,39 @@
         ]
       },
       {
+        "name": "CODA",
+        "packageName": "eu.kanade.tachiyomi.extension.all.coda",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.coda-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/all/coda/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.coda-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5227130946707289719",
+            "name": "CODA",
+            "language": "ja",
+            "homeUrl": "https://coda-cj.jp"
+          },
+          {
+            "id": "8095432978075808698",
+            "name": "CODA",
+            "language": "en",
+            "homeUrl": "https://coda-cj.jp"
+          },
+          {
+            "id": "8219519613124175514",
+            "name": "CODA",
+            "language": "zh",
+            "homeUrl": "https://coda-cj.jp"
+          }
+        ]
+      },
+      {
         "name": "Comic Fury",
         "packageName": "eu.kanade.tachiyomi.extension.all.comicfury",
         "resources": {
@@ -733,13 +766,13 @@
         "name": "Comic Growl",
         "packageName": "eu.kanade.tachiyomi.extension.all.comicgrowl",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-0/tachiyomi-all.comicgrowl-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.comicgrowl-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/all/comicgrowl/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-0/tachiyomi-all.comicgrowl-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.comicgrowl-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1196,13 +1229,13 @@
         "name": "Cubari",
         "packageName": "eu.kanade.tachiyomi.extension.all.cubari",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-all.cubari-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.cubari-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/all/cubari/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-all.cubari-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.cubari-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4815,13 +4848,13 @@
         "name": "MangaDex",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-all.mangadex-v1.6.8.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.mangadex-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/all/mangadex/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-all.mangadex-v1.6.8.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-all.mangadex-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -10910,13 +10943,13 @@
         "name": "Comic Verse",
         "packageName": "eu.kanade.tachiyomi.extension.ar.comicverse",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.comicverse-v1.6.25.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.comicverse-v1.6.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/comicverse/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.comicverse-v1.6.25.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.comicverse-v1.6.26.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106025",
-        "versionName": "1.6.25",
+        "versionCode": "106026",
+        "versionName": "1.6.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11225,13 +11258,13 @@
         "name": "Loner Translations",
         "packageName": "eu.kanade.tachiyomi.extension.ar.lonertranslations",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.lonertranslations-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.lonertranslations-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/lonertranslations/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.lonertranslations-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.lonertranslations-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11267,13 +11300,13 @@
         "name": "Manga Ai Land",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangaailand",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.mangaailand-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.mangaailand-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/mangaailand/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.mangaailand-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.mangaailand-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11460,6 +11493,27 @@
         ]
       },
       {
+        "name": "Mangarabi",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangarabi",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.mangarabi-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/mangarabi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.mangarabi-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3769621183183611390",
+            "name": "Mangarabi",
+            "language": "ar",
+            "homeUrl": "https://mangarabi.com"
+          }
+        ]
+      },
+      {
         "name": "MangaSpark",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangaspark",
         "resources": {
@@ -11631,13 +11685,13 @@
         "name": "Manhatok",
         "packageName": "eu.kanade.tachiyomi.extension.ar.manhatok",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.manhatok-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.manhatok-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/manhatok/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.manhatok-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.manhatok-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11652,13 +11706,13 @@
         "name": "Murim",
         "packageName": "eu.kanade.tachiyomi.extension.ar.murim",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.murim-v1.6.23.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.murim-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/murim/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.murim-v1.6.23.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.murim-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11799,13 +11853,13 @@
         "name": "REUO MANGA",
         "packageName": "eu.kanade.tachiyomi.extension.ar.reuomanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.reuomanga-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.reuomanga-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/reuomanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.reuomanga-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.reuomanga-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11883,13 +11937,13 @@
         "name": "XSano Manga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.xsanomanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.xsanomanga-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.xsanomanga-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/xsanomanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.xsanomanga-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.xsanomanga-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11904,13 +11958,13 @@
         "name": "Yokai",
         "packageName": "eu.kanade.tachiyomi.extension.ar.yokai",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.yokai-v1.6.23.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.yokai-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/yokai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.yokai-v1.6.23.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.yokai-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -11946,13 +12000,13 @@
         "name": "Yuri Moon Sub",
         "packageName": "eu.kanade.tachiyomi.extension.ar.yurimoonsub",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.yurimoonsub-v1.6.23.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.yurimoonsub-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ar/yurimoonsub/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-ar.yurimoonsub-v1.6.23.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ar.yurimoonsub-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -11960,6 +12014,27 @@
             "name": "Yuri Moon Sub",
             "language": "ar",
             "homeUrl": "https://yurimoonsub.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Anibel",
+        "packageName": "eu.kanade.tachiyomi.extension.be.anibel",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-be.anibel-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/be/anibel/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-be.anibel-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2059046293769507394",
+            "name": "Anibel",
+            "language": "be",
+            "homeUrl": "https://anibel.net"
           }
         ]
       },
@@ -12177,13 +12252,13 @@
         "name": "AllManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.allanime",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.allanime-v1.6.34.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.allanime-v1.6.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/allanime/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.allanime-v1.6.34.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.allanime-v1.6.35.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106034",
-        "versionName": "1.6.34",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -13245,6 +13320,27 @@
         ]
       },
       {
+        "name": "Comici Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.en.comicimanga",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.comicimanga-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/comicimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.comicimanga-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2508161185079893589",
+            "name": "Comici Manga",
+            "language": "en",
+            "homeUrl": "https://manga.comici.jp"
+          }
+        ]
+      },
+      {
         "name": "ComicLand",
         "packageName": "eu.kanade.tachiyomi.extension.en.comicland",
         "resources": {
@@ -13988,13 +14084,13 @@
         "name": "emaqi",
         "packageName": "eu.kanade.tachiyomi.extension.en.emaqi",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-en.emaqi-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.emaqi-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/emaqi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-0/tachiyomi-en.emaqi-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.emaqi-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -15164,13 +15260,13 @@
         "name": "Hiveworks Comics",
         "packageName": "eu.kanade.tachiyomi.extension.en.hiveworks",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-0/tachiyomi-en.hiveworks-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.hiveworks-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/hiveworks/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-0/tachiyomi-en.hiveworks-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.hiveworks-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -16612,6 +16708,27 @@
             "name": "Manga-Bay",
             "language": "en",
             "homeUrl": "https://manga-bay.biz"
+          }
+        ]
+      },
+      {
+        "name": "MangaBlaze",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangablaze",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangablaze-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/mangablaze/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangablaze-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6145388266378605164",
+            "name": "MangaBlaze",
+            "language": "en",
+            "homeUrl": "https://mangablaze.com"
           }
         ]
       },
@@ -18173,23 +18290,23 @@
         ]
       },
       {
-        "name": "MangaHot",
+        "name": "MangaFast",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangahot",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.mangahot-v1.6.70.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangahot-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/mangahot/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.mangahot-v1.6.70.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangahot-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1536742225206613908",
-            "name": "MangaHot",
+            "name": "MangaFast",
             "language": "en",
-            "homeUrl": "https://mangahot.org"
+            "homeUrl": "https://mangafast.to"
           }
         ]
       },
@@ -18341,6 +18458,27 @@
             "name": "MangaMelon",
             "language": "en",
             "homeUrl": "https://mangamelon.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaMikan (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangamikan",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangamikan-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/mangamikan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangamikan-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6285849454370177738",
+            "name": "MangaMikan (unoriginal)",
+            "language": "en",
+            "homeUrl": "https://mangamikan.com"
           }
         ]
       },
@@ -18669,13 +18807,13 @@
         "name": "Mangastash",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangastash",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.mangastash-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangastash-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/mangastash/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.mangastash-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.mangastash-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -19384,6 +19522,27 @@
         ]
       },
       {
+        "name": "Manhwa Toons",
+        "packageName": "eu.kanade.tachiyomi.extension.en.manhwatoons",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.manhwatoons-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/manhwatoons/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.manhwatoons-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "9049145405790091763",
+            "name": "Manhwa Toons",
+            "language": "en",
+            "homeUrl": "https://www.manhwatoons.com"
+          }
+        ]
+      },
+      {
         "name": "Manhwatop",
         "packageName": "eu.kanade.tachiyomi.extension.en.manhwatop",
         "resources": {
@@ -19702,13 +19861,13 @@
         "name": "Multporn",
         "packageName": "eu.kanade.tachiyomi.extension.en.multporn",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-en.multporn-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.multporn-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/multporn/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-en.multporn-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.multporn-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -19723,13 +19882,13 @@
         "name": "MurimScan",
         "packageName": "eu.kanade.tachiyomi.extension.en.murimscan",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.murimscan-v1.6.58.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.murimscan-v1.6.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/murimscan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-en.murimscan-v1.6.58.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.murimscan-v1.6.59.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106058",
-        "versionName": "1.6.58",
+        "versionCode": "106059",
+        "versionName": "1.6.59",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -21799,6 +21958,27 @@
         ]
       },
       {
+        "name": "Spider Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.spiderscans",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.spiderscans-v1.6.47.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/spiderscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.spiderscans-v1.6.47.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2240869475538192134",
+            "name": "Spider Scans",
+            "language": "en",
+            "homeUrl": "https://spiderscans.xyz"
+          }
+        ]
+      },
+      {
         "name": "SpyFakku",
         "packageName": "eu.kanade.tachiyomi.extension.en.spyfakku",
         "resources": {
@@ -22778,13 +22958,13 @@
         "name": "VIZ",
         "packageName": "eu.kanade.tachiyomi.extension.en.vizshonenjump",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-1/tachiyomi-en.vizshonenjump-v1.6.31.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.vizshonenjump-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/vizshonenjump/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-1/tachiyomi-en.vizshonenjump-v1.6.31.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-en.vizshonenjump-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -23877,13 +24057,13 @@
         "name": "Dark Room Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.darkroomfansub",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.darkroomfansub-v1.6.23.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.darkroomfansub-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/darkroomfansub/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.darkroomfansub-v1.6.23.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.darkroomfansub-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -23898,13 +24078,13 @@
         "name": "Dat-Gar Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.datgarscanlation",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.datgarscanlation-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.datgarscanlation-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/datgarscanlation/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.datgarscanlation-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.datgarscanlation-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -24213,13 +24393,13 @@
         "name": "Hibon BL Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.hibonblscanlation",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.hibonblscanlation-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.hibonblscanlation-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/hibonblscanlation/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.hibonblscanlation-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.hibonblscanlation-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -24318,13 +24498,13 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-es.ikigaimangas-v1.6.47.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.ikigaimangas-v1.6.48.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/ikigaimangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-es.ikigaimangas-v1.6.47.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.ikigaimangas-v1.6.48.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106047",
-        "versionName": "1.6.47",
+        "versionCode": "106048",
+        "versionName": "1.6.48",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -24486,13 +24666,13 @@
         "name": "JenTranslation",
         "packageName": "eu.kanade.tachiyomi.extension.es.jentranslation",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.jentranslation-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.jentranslation-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/jentranslation/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.jentranslation-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.jentranslation-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -24528,13 +24708,13 @@
         "name": "Kokkokutei Scan KT",
         "packageName": "eu.kanade.tachiyomi.extension.es.kokkokuteiscankt",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.kokkokuteiscankt-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.kokkokuteiscankt-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/kokkokuteiscankt/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.kokkokuteiscankt-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.kokkokuteiscankt-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -25011,13 +25191,13 @@
         "name": "Manga TV",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangatv",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.mangatv-v1.6.8.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.mangatv-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/mangatv/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-0/tachiyomi-es.mangatv-v1.6.8.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.mangatv-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -25477,13 +25657,13 @@
         "name": "ONF MANGAS",
         "packageName": "eu.kanade.tachiyomi.extension.es.onfmangas",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-es.onfmangas-v1.6.14.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.onfmangas-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/onfmangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-es.onfmangas-v1.6.14.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.onfmangas-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -25680,6 +25860,27 @@
             "name": "RavenManga",
             "language": "es",
             "homeUrl": "https://raventard.xyz"
+          }
+        ]
+      },
+      {
+        "name": "RDManhua",
+        "packageName": "eu.kanade.tachiyomi.extension.es.rdmanhua",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.rdmanhua-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/rdmanhua/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.rdmanhua-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5475437291849326563",
+            "name": "RDManhua",
+            "language": "es",
+            "homeUrl": "https://rdmanhua.com"
           }
         ]
       },
@@ -26089,6 +26290,27 @@
         ]
       },
       {
+        "name": "Tv y Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.tvymanga",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.tvymanga-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/tvymanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.tvymanga-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7347819692329027089",
+            "name": "Tv y Manga",
+            "language": "es",
+            "homeUrl": "https://tvymanga3.com"
+          }
+        ]
+      },
+      {
         "name": "Uchuujin Projects",
         "packageName": "eu.kanade.tachiyomi.extension.es.uchuujinprojects",
         "resources": {
@@ -26263,6 +26485,27 @@
         ]
       },
       {
+        "name": "ZonaTMO.net (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.es.zonatmonet",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.zonatmonet-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/zonatmonet/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.zonatmonet-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7638892618895616469",
+            "name": "ZonaTMO.net (unoriginal)",
+            "language": "es",
+            "homeUrl": "https://zonatmo.net"
+          }
+        ]
+      },
+      {
         "name": "ZonaTMO.org (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal",
         "resources": {
@@ -26287,13 +26530,13 @@
         "name": "Zonatmo.to (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoto",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-es.zonatmoto-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.zonatmoto-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/es/zonatmoto/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-es.zonatmoto-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-es.zonatmoto-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -26939,6 +27182,27 @@
         ]
       },
       {
+        "name": "Lelscan.net (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.lelscannet",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.lelscannet-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/lelscannet/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.lelscannet-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1779581893370857230",
+            "name": "Lelscan.net (unoriginal)",
+            "language": "fr",
+            "homeUrl": "https://lelscan.net"
+          }
+        ]
+      },
+      {
         "name": "Lelscan-VF",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lelscanvf",
         "resources": {
@@ -26963,13 +27227,13 @@
         "name": "Les Poroiniens",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lesporoiniens",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-fr.lesporoiniens-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.lesporoiniens-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/lesporoiniens/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-fr.lesporoiniens-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.lesporoiniens-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -27338,6 +27602,27 @@
         ]
       },
       {
+        "name": "Onvatrad",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.onvatrad",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.onvatrad-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/onvatrad/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.onvatrad-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5403201780263070641",
+            "name": "Onvatrad",
+            "language": "fr",
+            "homeUrl": "https://onvatrad.net"
+          }
+        ]
+      },
+      {
         "name": "Ortega Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.ortegascans",
         "resources": {
@@ -27593,13 +27878,13 @@
         "name": "Sushi-Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscan",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-fr.sushiscan-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.sushiscan-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/sushiscan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-fr.sushiscan-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.sushiscan-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -27628,6 +27913,27 @@
             "name": "Sushiscan (unoriginal)",
             "language": "fr",
             "homeUrl": "https://sushiscan.st"
+          }
+        ]
+      },
+      {
+        "name": "Toonaki",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.toonaki",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.toonaki-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/toonaki/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.toonaki-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1129326070903024737",
+            "name": "Toonaki",
+            "language": "fr",
+            "homeUrl": "https://toonaki.com"
           }
         ]
       },
@@ -27674,6 +27980,27 @@
         ]
       },
       {
+        "name": "Twatt",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.twatt",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.twatt-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/fr/twatt/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-fr.twatt-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5157242904926355900",
+            "name": "Twatt",
+            "language": "fr",
+            "homeUrl": "https://twatt.fr"
+          }
+        ]
+      },
+      {
         "name": "Univers Otaku (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.universotakust",
         "resources": {
@@ -27712,6 +28039,27 @@
             "name": "Yurei Scan",
             "language": "fr",
             "homeUrl": "https://yurei-scan.fr"
+          }
+        ]
+      },
+      {
+        "name": "MangaShelf",
+        "packageName": "eu.kanade.tachiyomi.extension.he.mangashelf",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-he.mangashelf-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/he/mangashelf/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-he.mangashelf-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "9109975566949298786",
+            "name": "MangaShelf",
+            "language": "he",
+            "homeUrl": "https://mangashelf.co.il"
           }
         ]
       },
@@ -27782,13 +28130,13 @@
         "name": "Aarlas",
         "packageName": "eu.kanade.tachiyomi.extension.id.aarlas",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.aarlas-v1.6.24.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.aarlas-v1.6.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/aarlas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.aarlas-v1.6.24.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.aarlas-v1.6.25.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106024",
-        "versionName": "1.6.24",
+        "versionCode": "106025",
+        "versionName": "1.6.25",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -28234,13 +28582,13 @@
         "name": "ReYume",
         "packageName": "eu.kanade.tachiyomi.extension.id.inazumanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.inazumanga-v1.6.51.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.inazumanga-v1.6.52.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/inazumanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.inazumanga-v1.6.51.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.inazumanga-v1.6.52.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106051",
-        "versionName": "1.6.51",
+        "versionCode": "106052",
+        "versionName": "1.6.52",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -28255,13 +28603,13 @@
         "name": "IniOtaku",
         "packageName": "eu.kanade.tachiyomi.extension.id.iniotaku",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.iniotaku-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.iniotaku-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/iniotaku/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.iniotaku-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.iniotaku-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -28483,6 +28831,27 @@
         ]
       },
       {
+        "name": "KomikDex",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikdex",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.komikdex-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/komikdex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.komikdex-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6962341117713900367",
+            "name": "KomikDex",
+            "language": "id",
+            "homeUrl": "https://komikdex.net"
+          }
+        ]
+      },
+      {
         "name": "Komikindo",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikindo",
         "resources": {
@@ -28654,20 +29023,20 @@
         "name": "Komiku",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiku",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-id.komiku-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.komiku-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/komiku/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-1/tachiyomi-id.komiku-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.komiku-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4838485846640015979",
             "name": "Komiku",
             "language": "id",
-            "homeUrl": "https://komiku.org"
+            "homeUrl": "https://komiku.to"
           }
         ]
       },
@@ -28801,13 +29170,13 @@
         "name": "LepoyTL",
         "packageName": "eu.kanade.tachiyomi.extension.id.lepoytl",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.lepoytl-v1.6.24.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.lepoytl-v1.6.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/lepoytl/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.lepoytl-v1.6.24.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.lepoytl-v1.6.25.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106024",
-        "versionName": "1.6.24",
+        "versionCode": "106025",
+        "versionName": "1.6.25",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -28822,13 +29191,13 @@
         "name": "Lightsaber Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.id.lightsaberscanlation",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.lightsaberscanlation-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.lightsaberscanlation-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/lightsaberscanlation/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.lightsaberscanlation-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.lightsaberscanlation-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -29246,13 +29615,13 @@
         "name": "NgamenKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.ngamenkomik",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.ngamenkomik-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.ngamenkomik-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/ngamenkomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.ngamenkomik-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.ngamenkomik-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -29603,13 +29972,13 @@
         "name": "ShiyuraSub",
         "packageName": "eu.kanade.tachiyomi.extension.id.shiyurasub",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.shiyurasub-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.shiyurasub-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/id/shiyurasub/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-id.shiyurasub-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-id.shiyurasub-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -29877,6 +30246,27 @@
             "name": "AnimeShinigami",
             "language": "it",
             "homeUrl": "https://www.animeshinigami.com"
+          }
+        ]
+      },
+      {
+        "name": "Beyond The Ataraxia",
+        "packageName": "eu.kanade.tachiyomi.extension.it.beyondtheataraxia",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-it.beyondtheataraxia-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/it/beyondtheataraxia/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-it.beyondtheataraxia-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3802307861742518263",
+            "name": "Beyond The Ataraxia",
+            "language": "it",
+            "homeUrl": "https://www.beyondtheataraxia.com"
           }
         ]
       },
@@ -30304,13 +30694,13 @@
         "name": "Asacomi",
         "packageName": "eu.kanade.tachiyomi.extension.ja.asacomi",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.asacomi-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.asacomi-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/asacomi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.asacomi-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.asacomi-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30346,13 +30736,13 @@
         "name": "Bibibi Comic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.bibibicomic",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.bibibicomic-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.bibibicomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/bibibicomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.bibibicomic-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.bibibicomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30367,13 +30757,13 @@
         "name": "Big Comics",
         "packageName": "eu.kanade.tachiyomi.extension.ja.bigcomics",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.bigcomics-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.bigcomics-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/bigcomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.bigcomics-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.bigcomics-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -30388,13 +30778,13 @@
         "name": "Booklista Studio",
         "packageName": "eu.kanade.tachiyomi.extension.ja.booklistastudio",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.booklistastudio-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.booklistastudio-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/booklistastudio/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.booklistastudio-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.booklistastudio-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30682,13 +31072,13 @@
         "name": "G-Comi",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comicmedu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicmedu-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicmedu-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/gcomi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicmedu-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicmedu-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -30766,13 +31156,13 @@
         "name": "Comic Pash",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comicpash",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicpash-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicpash-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/comicpash/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicpash-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicpash-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30787,13 +31177,13 @@
         "name": "Comic Ride",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comicride",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicride-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicride-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/comicride/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicride-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicride-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30808,13 +31198,13 @@
         "name": "Comic Room Base",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comicroombase",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicroombase-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicroombase-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/comicroombase/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicroombase-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicroombase-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30829,13 +31219,13 @@
         "name": "Comic Ryu",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comicryu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicryu-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicryu-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/comicryu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comicryu-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comicryu-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -30913,13 +31303,13 @@
         "name": "Comirela",
         "packageName": "eu.kanade.tachiyomi.extension.ja.comirela",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comirela-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comirela-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/comirela/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.comirela-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.comirela-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31360,13 +31750,13 @@
         "name": "Hana To Yume+",
         "packageName": "eu.kanade.tachiyomi.extension.ja.hanayume",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.hanayume-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.hanayume-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/hanayume/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.hanayume-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.hanayume-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31381,13 +31771,13 @@
         "name": "HAYA Comic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.hayacomic",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.hayacomic-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.hayacomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/hayacomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.hayacomic-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.hayacomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31423,13 +31813,13 @@
         "name": "HERO'S Web",
         "packageName": "eu.kanade.tachiyomi.extension.ja.herosweb",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.herosweb-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.herosweb-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/herosweb/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.herosweb-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.herosweb-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31570,13 +31960,13 @@
         "name": "J-N Books",
         "packageName": "eu.kanade.tachiyomi.extension.ja.jnbooks",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.jnbooks-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.jnbooks-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/jnbooks/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.jnbooks-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.jnbooks-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31654,13 +32044,13 @@
         "name": "KimiComi",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kimicomi",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.kimicomi-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.kimicomi-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/kimicomi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.kimicomi-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.kimicomi-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31885,13 +32275,13 @@
         "name": "MagKan",
         "packageName": "eu.kanade.tachiyomi.extension.ja.magkan",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.magkan-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.magkan-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/magkan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.magkan-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.magkan-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31927,13 +32317,13 @@
         "name": "MangaBang Comics",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangabang",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangabang-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangabang-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/mangabang/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangabang-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangabang-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31969,13 +32359,13 @@
         "name": "MangaBu",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangabu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangabu-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangabu-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/mangabu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangabu-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangabu-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31990,13 +32380,13 @@
         "name": "Champion Cross",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangacross",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangacross-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangacross-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/championcross/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangacross-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangacross-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -32137,13 +32527,13 @@
         "name": "Mangalt",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangalt",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangalt-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangalt-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/mangalt/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangalt-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangalt-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -32431,13 +32821,13 @@
         "name": "Manga SPA",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangaspa",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangaspa-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangaspa-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/mangaspa/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangaspa-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangaspa-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -32515,13 +32905,13 @@
         "name": "Manga Zegra",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangazegra",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangazegra-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangazegra-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/mangazegra/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.mangazegra-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.mangazegra-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -32620,13 +33010,13 @@
         "name": "Nami Comic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.namicomic",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.namicomic-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.namicomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/namicomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.namicomic-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.namicomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -32788,13 +33178,13 @@
         "name": "PiaComic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.piacomic",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.piacomic-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.piacomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/piacomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.piacomic-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.piacomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -33170,13 +33560,13 @@
         "name": "RimacomiPlus",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rimacomiplus",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.rimacomiplus-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.rimacomiplus-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/rimacomiplus/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.rimacomiplus-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.rimacomiplus-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -33380,13 +33770,13 @@
         "name": "TakeComic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.takecomic",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.takecomic-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.takecomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/takecomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.takecomic-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.takecomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -33617,13 +34007,13 @@
         "name": "Young Animal",
         "packageName": "eu.kanade.tachiyomi.extension.ja.younganimal",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.younganimal-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.younganimal-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/younganimal/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.younganimal-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.younganimal-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -33638,13 +34028,13 @@
         "name": "Young Champion",
         "packageName": "eu.kanade.tachiyomi.extension.ja.youngchampion",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.youngchampion-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.youngchampion-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ja/youngchampion/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-2/tachiyomi-ja.youngchampion-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ja.youngchampion-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -33715,6 +34105,27 @@
             "name": "Zerosum Online",
             "language": "ja",
             "homeUrl": "https://zerosumonline.com"
+          }
+        ]
+      },
+      {
+        "name": "Manraku",
+        "packageName": "eu.kanade.tachiyomi.extension.ka.manraku",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ka.manraku-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ka/manraku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ka.manraku-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6561636924115595290",
+            "name": "Manraku",
+            "language": "ka",
+            "homeUrl": "https://manraku.ge"
           }
         ]
       },
@@ -34401,6 +34812,27 @@
         ]
       },
       {
+        "name": "AcervoEremita",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.acervoeremita",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.acervoeremita-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/acervoeremita/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.acervoeremita-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7769570061083458124",
+            "name": "AcervoEremita",
+            "language": "pt-BR",
+            "homeUrl": "https://acervoeremita.com"
+          }
+        ]
+      },
+      {
         "name": "Acervo Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.acervohentai",
         "resources": {
@@ -34530,13 +34962,13 @@
         "name": "Apenas Uma F\u00e3",
         "packageName": "eu.kanade.tachiyomi.extension.pt.apenasumafa",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.apenasumafa-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.apenasumafa-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/core/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.apenasumafa-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.apenasumafa-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -34929,13 +35361,13 @@
         "name": "Duo Scans",
         "packageName": "eu.kanade.tachiyomi.extension.pt.duoscans",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.duoscans-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.duoscans-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/duoscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.duoscans-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.duoscans-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -35118,13 +35550,13 @@
         "name": "GALAX Scans",
         "packageName": "eu.kanade.tachiyomi.extension.pt.galaxscanlator",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.galaxscanlator-v1.6.24.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.galaxscanlator-v1.6.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/galaxscanlator/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.galaxscanlator-v1.6.24.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.galaxscanlator-v1.6.25.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106024",
-        "versionName": "1.6.24",
+        "versionCode": "106025",
+        "versionName": "1.6.25",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -35181,13 +35613,13 @@
         "name": "Hanmokku Scan",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hanmokkuscan",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.hanmokkuscan-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.hanmokkuscan-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/hanmokkuscan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.hanmokkuscan-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.hanmokkuscan-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -35706,13 +36138,13 @@
         "name": "Leitor Reverse",
         "packageName": "eu.kanade.tachiyomi.extension.pt.leitorreverse",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.leitorreverse-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.leitorreverse-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/leitorreverse/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.leitorreverse-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.leitorreverse-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -35748,13 +36180,13 @@
         "name": "Ler 999",
         "packageName": "eu.kanade.tachiyomi.extension.pt.ler999",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.ler999-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.ler999-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/ler999/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.ler999-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.ler999-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -36399,13 +36831,13 @@
         "name": "Pink Rosa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.pinkrosa",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.pinkrosa-v1.6.23.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.pinkrosa-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/pinkrosa/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.pinkrosa-v1.6.23.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.pinkrosa-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -36732,6 +37164,27 @@
         ]
       },
       {
+        "name": "Solo Scanlator",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.soloscanlator",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.soloscanlator-v1.6.22.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/soloscanlator/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.soloscanlator-v1.6.22.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2243251765512433603",
+            "name": "Solo Scanlator",
+            "language": "pt-BR",
+            "homeUrl": "https://solooscan.blogspot.com"
+          }
+        ]
+      },
+      {
         "name": "Nexus Toons",
         "packageName": "eu.kanade.tachiyomi.extension.pt.spectralscan",
         "resources": {
@@ -36945,13 +37398,13 @@
         "name": "Temaki mang\u00e1s",
         "packageName": "eu.kanade.tachiyomi.extension.pt.temakimangas",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.temakimangas-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.temakimangas-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/temakimangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.temakimangas-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.temakimangas-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -37029,13 +37482,13 @@
         "name": "Tradu\u00e7\u00f5es do Lipe",
         "packageName": "eu.kanade.tachiyomi.extension.pt.traducoesdolipe",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.traducoesdolipe-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.traducoesdolipe-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/pt/traducoesdolipe/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-pt.traducoesdolipe-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-pt.traducoesdolipe-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -37232,6 +37685,27 @@
             "name": "ZettaHQ",
             "language": "pt-BR",
             "homeUrl": "https://zettahq.com"
+          }
+        ]
+      },
+      {
+        "name": "RoManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ro.romanga",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ro.romanga-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ro/romanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ro.romanga-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "64420152768409117",
+            "name": "RoManga",
+            "language": "ro",
+            "homeUrl": "https://reader.romanga.ro"
           }
         ]
       },
@@ -37488,6 +37962,27 @@
             "name": "MangaLib",
             "language": "ru",
             "homeUrl": "https://mangalib.me"
+          }
+        ]
+      },
+      {
+        "name": "MangaLove",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.mangalove",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ru.mangalove-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/ru/mangalove/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-ru.mangalove-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7007780003396282300",
+            "name": "MangaLove",
+            "language": "ru",
+            "homeUrl": "https://mangalove.ru"
           }
         ]
       },
@@ -38340,6 +38835,27 @@
         ]
       },
       {
+        "name": "HaremManga",
+        "packageName": "eu.kanade.tachiyomi.extension.th.haremmanga",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.haremmanga-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/th/haremmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.haremmanga-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3067848760676891136",
+            "name": "HaremManga",
+            "language": "th",
+            "homeUrl": "https://www.haremmanga.net"
+          }
+        ]
+      },
+      {
         "name": "HentaiThai",
         "packageName": "eu.kanade.tachiyomi.extension.th.hentaithaicom",
         "resources": {
@@ -38609,6 +39125,27 @@
             "name": "MangaSuper",
             "language": "th",
             "homeUrl": "https://mangasuper.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaThaiPlus",
+        "packageName": "eu.kanade.tachiyomi.extension.th.mangathaiplus",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.mangathaiplus-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/th/mangathaiplus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.mangathaiplus-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1411025808249844993",
+            "name": "MangaThaiPlus",
+            "language": "th",
+            "homeUrl": "https://mangathaiplus.com"
           }
         ]
       },
@@ -39162,13 +39699,13 @@
         "name": "Toonjai",
         "packageName": "eu.kanade.tachiyomi.extension.th.toonjai",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-th.toonjai-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.toonjai-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/th/toonjai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-th.toonjai-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-th.toonjai-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -39222,6 +39759,27 @@
         ]
       },
       {
+        "name": "Adonis Fansub",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.adonisfansub",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.adonisfansub-v1.6.53.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/adonisfansub/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.adonisfansub-v1.6.53.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106053",
+        "versionName": "1.6.53",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8964063758548358169",
+            "name": "Adonis Fansub",
+            "language": "tr",
+            "homeUrl": "https://manga.adonisfansub.com"
+          }
+        ]
+      },
+      {
         "name": "AeroToon",
         "packageName": "eu.kanade.tachiyomi.extension.tr.aerotoon",
         "resources": {
@@ -39246,13 +39804,13 @@
         "name": "AesirScans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.aesirscans",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.aesirscans-v1.6.21.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.aesirscans-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/aesirscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.aesirscans-v1.6.21.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.aesirscans-v1.6.22.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106021",
-        "versionName": "1.6.21",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39267,13 +39825,13 @@
         "name": "Afrodit Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.afroditscans",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.afroditscans-v1.6.38.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.afroditscans-v1.6.39.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/afroditscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.afroditscans-v1.6.38.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.afroditscans-v1.6.39.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106038",
-        "versionName": "1.6.38",
+        "versionCode": "106039",
+        "versionName": "1.6.39",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39519,13 +40077,13 @@
         "name": "Elder Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.eldermanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.eldermanga-v1.6.10.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.eldermanga-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/eldermanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.eldermanga-v1.6.10.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.eldermanga-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39540,13 +40098,13 @@
         "name": "Eski Mangalar",
         "packageName": "eu.kanade.tachiyomi.extension.tr.eskimangalar",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.eskimangalar-v1.6.8.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.eskimangalar-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/eskimangalar/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.eskimangalar-v1.6.8.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.eskimangalar-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39603,13 +40161,13 @@
         "name": "gafeland",
         "packageName": "eu.kanade.tachiyomi.extension.tr.gafeland",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-tr.gafeland-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.gafeland-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/gafeland/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-tr.gafeland-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.gafeland-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39813,13 +40371,13 @@
         "name": "KazeScans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.kazescans",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.kazescans-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.kazescans-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/kazescans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.kazescans-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.kazescans-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -39939,13 +40497,13 @@
         "name": "Limon Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.limonmanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.limonmanga-v1.6.8.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.limonmanga-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/limonmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.limonmanga-v1.6.8.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.limonmanga-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -40065,13 +40623,13 @@
         "name": "Manga Kulesi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangakulesi",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.mangakulesi-v1.6.8.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.mangakulesi-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/mangakulesi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.mangakulesi-v1.6.8.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.mangakulesi-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -40191,13 +40749,13 @@
         "name": "Manga Bah\u00e7esi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangaship",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.mangaship-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.mangaship-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/mangaship/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.mangaship-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.mangaship-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -40800,13 +41358,13 @@
         "name": "Pati Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.patimanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.patimanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.patimanga-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/patimanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.patimanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.patimanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -40989,13 +41547,13 @@
         "name": "Shadow \u00c7eviri",
         "packageName": "eu.kanade.tachiyomi.extension.tr.shadowceviri",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.shadowceviri-v1.6.22.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.shadowceviri-v1.6.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/shadowceviri/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-tr.shadowceviri-v1.6.22.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.shadowceviri-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -41066,6 +41624,27 @@
             "name": "Slept Manga",
             "language": "tr",
             "homeUrl": "https://sleptmanga.com.tr"
+          }
+        ]
+      },
+      {
+        "name": "SNSCOEUR",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.snscoeur",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.snscoeur-v1.6.22.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/snscoeur/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.snscoeur-v1.6.22.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5426521468161236780",
+            "name": "SNSCOEUR",
+            "language": "tr",
+            "homeUrl": "https://snscoeurturkey.blogspot.com"
           }
         ]
       },
@@ -41157,13 +41736,13 @@
         "name": "Tenshi Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.tenshimanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.tenshimanga-v1.6.9.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.tenshimanga-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/tenshimanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.tenshimanga-v1.6.9.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.tenshimanga-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -41325,13 +41904,13 @@
         "name": "Uzay Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.uzaymanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.uzaymanga-v1.6.50.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.uzaymanga-v1.6.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/tr/uzaymanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-tr.uzaymanga-v1.6.50.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-tr.uzaymanga-v1.6.51.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106050",
-        "versionName": "1.6.50",
+        "versionCode": "106051",
+        "versionName": "1.6.51",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -41812,13 +42391,13 @@
         "name": "DaoMeoDen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.daomeoden",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.daomeoden-v1.6.6.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.daomeoden-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/daomeoden/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.daomeoden-v1.6.6.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.daomeoden-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -41896,20 +42475,20 @@
         "name": "Dua Leo Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.dualeotruyen-v1.6.44.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.dualeotruyen-v1.6.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/dualeotruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.dualeotruyen-v1.6.44.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.dualeotruyen-v1.6.45.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106044",
-        "versionName": "1.6.44",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1039830224122325226",
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
-            "homeUrl": "https://dualeotruyenet.com"
+            "homeUrl": "https://dualeotruyenil.com"
           }
         ]
       },
@@ -41938,13 +42517,13 @@
         "name": "FastScan",
         "packageName": "eu.kanade.tachiyomi.extension.vi.fastscan",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.fastscan-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.fastscan-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/fastscan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.fastscan-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.fastscan-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -42169,13 +42748,13 @@
         "name": "LavibitWindroom",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lavibitwindroom",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.lavibitwindroom-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.lavibitwindroom-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/lavibitwindroom/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-vi.lavibitwindroom-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.lavibitwindroom-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42358,13 +42937,13 @@
         "name": "MangaMori",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mangamori",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.mangamori-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mangamori-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/mangamori/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.mangamori-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mangamori-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -42372,6 +42951,27 @@
             "name": "MangaMori",
             "language": "vi",
             "homeUrl": "https://mangamori.dev"
+          }
+        ]
+      },
+      {
+        "name": "ManhuaVN",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.manhuavn",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.manhuavn-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/manhuavn/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.manhuavn-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2947359002861621442",
+            "name": "ManhuaVN",
+            "language": "vi",
+            "homeUrl": "https://manhuavn2.com"
           }
         ]
       },
@@ -42442,13 +43042,13 @@
         "name": "MeoSua",
         "packageName": "eu.kanade.tachiyomi.extension.vi.meosua",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.meosua-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.meosua-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/meosua/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.meosua-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.meosua-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42484,13 +43084,13 @@
         "name": "MiMiHentai",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mimihentai",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/6a840e0/tachiyomi-vi.mimihentai-v1.6.9.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mimihentai-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/mimihentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/6a840e0/tachiyomi-vi.mimihentai-v1.6.9.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mimihentai-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -42505,13 +43105,13 @@
         "name": "MinoTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.minotruyen",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.minotruyen-v1.6.9.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.minotruyen-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/minotruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.minotruyen-v1.6.9.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.minotruyen-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42563,13 +43163,13 @@
         "name": "MToon",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mtoon",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-vi.mtoon-v1.6.1.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mtoon-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/mtoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/77c6655-1/tachiyomi-vi.mtoon-v1.6.1.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.mtoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42584,13 +43184,13 @@
         "name": "NavyTeam",
         "packageName": "eu.kanade.tachiyomi.extension.vi.navyteam",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.navyteam-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.navyteam-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/navyteam/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.navyteam-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.navyteam-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43004,13 +43604,13 @@
         "name": "TeleTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.teletruyen",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.teletruyen-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.teletruyen-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/teletruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-vi.teletruyen-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.teletruyen-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43207,6 +43807,27 @@
             "name": "TruyenQQ VN",
             "language": "vi",
             "homeUrl": "https://truyenqq.com.vn"
+          }
+        ]
+      },
+      {
+        "name": "TruyenTranh3Q",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.truyentranh3q",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.truyentranh3q-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/truyentranh3q/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.truyentranh3q-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8738237169240254245",
+            "name": "TruyenTranh3Q",
+            "language": "vi",
+            "homeUrl": "https://truyentranh3q.org"
           }
         ]
       },
@@ -43446,6 +44067,27 @@
         ]
       },
       {
+        "name": "ViViComi",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.vivicomi",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.vivicomi-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/vi/vivicomi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-vi.vivicomi-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7034813677623391958",
+            "name": "ViViComi",
+            "language": "vi",
+            "homeUrl": "https://vivicomi21.info"
+          }
+        ]
+      },
+      {
         "name": "YuriGarden",
         "packageName": "eu.kanade.tachiyomi.extension.vi.yurigarden",
         "resources": {
@@ -43665,13 +44307,13 @@
         "name": "Bika Manhua (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.zh.bikamanhua",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.bikamanhua-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.bikamanhua-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/bikamanhua/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.bikamanhua-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.bikamanhua-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -44480,6 +45122,27 @@
         ]
       },
       {
+        "name": "Laimanhua",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.laimanhua",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.laimanhua-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/laimanhua/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.laimanhua-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "116440069466480823",
+            "name": "\u6765\u6f2b\u753b",
+            "language": "zh",
+            "homeUrl": "https://www.laimanhua88.com"
+          }
+        ]
+      },
+      {
         "name": "Longjinman",
         "packageName": "eu.kanade.tachiyomi.extension.zh.longjinman",
         "resources": {
@@ -44643,13 +45306,13 @@
         "name": "Manhua Manga",
         "packageName": "eu.kanade.tachiyomi.extension.zh.manhuamanga",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-zh.manhuamanga-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.manhuamanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/manhuamanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/273296a-2/tachiyomi-zh.manhuamanga-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.manhuamanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -44710,13 +45373,13 @@
         "name": "Manhuawu",
         "packageName": "eu.kanade.tachiyomi.extension.zh.manhuawu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.manhuawu-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.manhuawu-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/manhuawu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.manhuawu-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.manhuawu-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -44836,13 +45499,13 @@
         "name": "Manhua160",
         "packageName": "eu.kanade.tachiyomi.extension.zh.mh160",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.mh160-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.mh160-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/mh160/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.mh160-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.mh160-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -44893,13 +45556,13 @@
         "name": "Miaoqu Manhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.miaoqu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.miaoqu-v1.6.6.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.miaoqu-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/miaoqu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.miaoqu-v1.6.6.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.miaoqu-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -45066,13 +45729,13 @@
         "name": "Qimanwu",
         "packageName": "eu.kanade.tachiyomi.extension.zh.qimanwu",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.qimanwu-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.qimanwu-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/qimanwu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.qimanwu-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.qimanwu-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -45213,13 +45876,13 @@
         "name": "6Manhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.sixmh",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.sixmh-v1.6.5.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.sixmh-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/sixmh/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.sixmh-v1.6.5.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.sixmh-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -45276,13 +45939,13 @@
         "name": "TIBIU Comics",
         "packageName": "eu.kanade.tachiyomi.extension.zh.tibiucomics",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.tibiucomics-v1.6.4.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.tibiucomics-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/tibiucomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.tibiucomics-v1.6.4.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.tibiucomics-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -45297,13 +45960,13 @@
         "name": "Tongli",
         "packageName": "eu.kanade.tachiyomi.extension.zh.tongli",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.tongli-v1.6.2.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.tongli-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/tongli/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.tongli-v1.6.2.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.tongli-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -45374,6 +46037,27 @@
             "name": "vomic",
             "language": "zh",
             "homeUrl": "https://vomicmh.com"
+          }
+        ]
+      },
+      {
+        "name": "W Manhua",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.wmanhua",
+        "resources": {
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.wmanhua-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/wmanhua/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.wmanhua-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6546798289069284731",
+            "name": "W\u6f2b\u753b",
+            "language": "zh",
+            "homeUrl": "https://www.wmanhua.com"
           }
         ]
       },
@@ -45515,13 +46199,13 @@
         "name": "Zaimanhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.zaimanhua",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.zaimanhua-v1.6.3.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.zaimanhua-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/zh/zaimanhua/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/d808793-3/tachiyomi-zh.zaimanhua-v1.6.3.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/fc305dd/tachiyomi-zh.zaimanhua-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
