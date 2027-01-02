@@ -12951,13 +12951,13 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/2c0749b/tachiyomi-en.batcave-v1.6.20.apk",
+          "apkUrl": "https://github.com/cuong-tran/manga-repo/releases/download/4c57031/tachiyomi-en.batcave-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/tachiyomi-extensions@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/2c0749b/tachiyomi-en.batcave-v1.6.20.jar"
+          "jarUrl": "https://github.com/cuong-tran/manga-repo/releases/download/4c57031/tachiyomi-en.batcave-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
